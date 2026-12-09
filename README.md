@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack .NET** · +5 años en IT · C#, .NET 8, ASP.NET Core, SQL Server, Angular, React, TypeScript
 
-Más de 5 años en IT y más de 3 años y medio como desarrollador, en sistemas de retail, logística y ERP. Foco en backend y optimización de consultas T-SQL, con Azure (Azure SQL, Service Bus) y CI/CD con Jenkins en Cencosud. En proyectos propios uso AWS (Lambda, CloudWatch) y Python (FastAPI). Uso IA aplicada al desarrollo (Claude Code) para acelerar implementación, revisión y QA, validando cada cambio con pruebas.
+Más de 5 años en IT y más de 3 años y medio como desarrollador, en sistemas de retail, logística y ERP. Foco en backend y optimización de consultas T-SQL, con Azure (Azure SQL, Service Bus) y CI/CD con Jenkins en Cencosud. En proyectos propios trabajé con AWS (Lambda en Python, API Gateway, CloudWatch, SAM) y Python (FastAPI). Uso IA aplicada al desarrollo (Claude Code) para acelerar implementación, revisión y QA, validando cada cambio con pruebas.
 
 [Portfolio](https://dilaciolautaro.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/lautaro-di-lacio) · [CV en PDF](https://dilaciolautaro.github.io/portfolio/CV-Lautaro-Di-Lacio.pdf) · lautarodilacio2002@gmail.com
 
@@ -29,7 +29,7 @@ El código de SousChef y de Golden Classic es privado. Cada link lleva a la pres
 - **Bases de datos:** SQL Server, PostgreSQL, MySQL, MongoDB
 - **Frontend:** Angular, AngularJS, Angular Material, React, Next.js, Vue.js, Bootstrap, HTML, CSS
 - **Prácticas:** Patrones de Diseño, SOLID, Clean Architecture, Microservicios, pruebas unitarias (NUnit), code review, Scrum
-- **Cloud y DevOps:** Azure (Azure SQL, Service Bus), Jenkins, Azure DevOps, AWS (Lambda, CloudWatch), Docker, Docker Compose, GitHub Actions, Supabase, Firebase
+- **Cloud y DevOps:** Azure (Azure SQL, Service Bus), Jenkins, Azure DevOps, AWS (Lambda, API Gateway, CloudWatch, SAM), Docker, Docker Compose, GitHub Actions, Supabase, Firebase
 - **Herramientas:** Git, GitLab, Postman, Insomnia, Jira, Confluence, Power BI
 - **Python y datos:** Python, FastAPI, Django, pandas, Apache Airflow (proyectos y Licenciatura en Ciencias de Datos)
 - **IA aplicada:** integración de LLMs (Claude, Gemini, Groq), tool calling, RAG, evals con promptfoo, Langfuse, Claude Code
